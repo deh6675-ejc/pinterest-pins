@@ -4523,5 +4523,11 @@
     "postedAt": "2026-12-02T11:31:16.436Z",
     "board": "Acrylic Painting & Miniatures",
     "kind": "direct"
+  },
+  "2026-12-02-01": {
+    "pinId": "904942118916098513",
+    "postedAt": "2026-12-02T15:32:34.711Z",
+    "board": "Small Apartment Organization",
+    "kind": "guide"
   }
 }
