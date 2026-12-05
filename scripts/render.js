@@ -4,6 +4,7 @@ const { createCanvas, loadImage, registerFont } = require('canvas');
 const fs = require('fs');
 const path = require('path');
 const sharp = require('sharp');
+const info = require('./infographic');
 
 registerFont(path.join(__dirname, '../fonts/Montserrat-Black.ttf'), { family: 'Montserrat', weight: '900' });
 registerFont(path.join(__dirname, '../fonts/Inter-Medium.ttf'), { family: 'Inter', weight: '500' });
@@ -14,7 +15,8 @@ registerFont(path.join(__dirname, '../fonts/Inter-Bold.ttf'), { family: 'Inter',
 // Both layouts (default and "full") work at either size; the loop sets these per pin before rendering.
 const SIZES = { std: [1024, 1536, 610], tall: [1000, 1778, 700] };
 let W, H, PHOTO_TOP;
-function setSize(pin) { [W, H, PHOTO_TOP] = SIZES[pin.size === 'tall' ? 'tall' : 'std']; }
+// Text-first layouts (scripts/infographic.js) default to 9:16 unless the pin says "size": "std".
+function setSize(pin) { const tall = pin.size === 'tall' || (info.LAYOUTS.includes(pin.layout) && pin.size !== 'std'); [W, H, PHOTO_TOP] = SIZES[tall ? 'tall' : 'std']; }
 setSize({});
 
 // --- IPTC Gen-AI provenance -------------------------------------------------
@@ -199,6 +201,17 @@ async function renderPin(pin, heroPath) {
       if (!fs.existsSync(art)) { missing.push(art); continue; }
       fs.writeFileSync(out, withXmp(await sharp(art).resize(W, H, { fit: 'contain', background: '#FAF6EF' }).png().toBuffer()));
       made++; console.log('copied art', out); continue;
+    }
+    if (info.LAYOUTS.includes(pin.layout)) {
+      let img = null;
+      if (info.NEEDS_PHOTO.has(pin.layout)) {
+        const hp = `hero/${pin.site}/${pin.hero || pin.slug}.webp`;
+        if (!fs.existsSync(hp)) { missing.push(hp); continue; }
+        img = await loadImage(await sharp(hp).png().toBuffer());
+      }
+      const c = createCanvas(W, H); info.renderInfo(pin, c.getContext('2d'), W, H, img);
+      fs.writeFileSync(out, withXmp(c.toBuffer('image/png')));
+      made++; console.log('rendered info', pin.layout, out); continue;
     }
     const hero = `hero/${pin.site}/${pin.hero || pin.slug}.webp`;
     if (!fs.existsSync(hero)) { missing.push(hero); continue; }

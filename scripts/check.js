@@ -18,6 +18,9 @@ const DIRECT_LINK = /^https:\/\/www\.amazon\.com\/dp\/[A-Z0-9]{10}\?tag=smartpin
 const file = process.argv[2];
 if (!file) { console.error('usage: node scripts/check.js pins/YYYY-MM-DD.json'); process.exit(1); }
 const plan = JSON.parse(fs.readFileSync(file, 'utf8'));
+// Text-first layouts (scripts/infographic.js, 2026-12-05): no hero photo unless the layout needs one.
+const INFO = require('./infographic');
+const textOnly = p => !p.art && INFO.LAYOUTS.includes(p.layout) && !INFO.NEEDS_PHOTO.has(p.layout);
 const errs = [];
 const pins = plan.pins || [];
 if (pins.length > rules.maxPerDay) errs.push(`${pins.length} pins > maxPerDay ${rules.maxPerDay}`);
@@ -34,7 +37,12 @@ for (const p of pins) {
   if (p.desc && p.desc.length > 500) errs.push(`${p.key}: description > 500 chars`);
   if (p.desc && !/Contains affiliate links\./.test(p.desc)) errs.push(`${p.key}: missing "Contains affiliate links."`);
   if (p.title && p.title.length > 100) errs.push(`${p.key}: title > 100 chars`);
-  const img = `${p.site}/${p.hero || p.slug}|${p.head}|${p.cropX ?? 0.5}`;
+  if (p.layout && !['full'].concat(INFO.LAYOUTS).includes(p.layout)) errs.push(`${p.key}: unknown layout "${p.layout}"`);
+  if (INFO.LAYOUTS.includes(p.layout)) {
+    if (p.layout === 'compare') { if (!Array.isArray(p.cols) || p.cols.length !== 2 || !Array.isArray(p.rows) || p.rows.length < 3 || p.rows.length > 6) errs.push(`${p.key}: compare needs cols[2] and 3-6 rows`); }
+    else { const n = (p.items || []).length, max = p.layout === 'photolist' ? 4 : 6; if (n < 3 || n > max) errs.push(`${p.key}: ${p.layout} needs 3-${max} items (got ${n})`); }
+  }
+  const img = textOnly(p) ? `text|${p.layout}|${p.head}` : `${p.site}/${p.hero || p.slug}|${p.head}|${p.cropX ?? 0.5}`;
   if (images.has(img)) errs.push(`${p.key}: same photo+headline+crop as another pin`); images.add(img);
   if (/bit\.ly|tinyurl|amzn\.to/.test(p.link)) errs.push(`${p.key}: shortened links are not allowed`);
   if (p.kind === 'guide') {
@@ -72,18 +80,19 @@ for (const p of pins) {
     if (!/^\d\d-[a-z0-9-]+\.png$/.test(p.png)) errs.push(`${p.key}: png must look like 07-some-slug.png`);
     if (pngs.has(p.png)) errs.push(`${p.key}: png ${p.png} used twice in this plan`); pngs.add(p.png);
   }
-  if (p.size !== undefined && p.size !== 'tall') errs.push(`${p.key}: size must be "tall" or omitted`);
+  if (p.size !== undefined && p.size !== 'tall' && !(p.size === 'std' && INFO.LAYOUTS.includes(p.layout))) errs.push(`${p.key}: size must be "tall" or omitted`);
   if (p.art && !fs.existsSync(`art/${p.art}`)) errs.push(`${p.key}: art/${p.art} not found`);
-  if (!p.art && !fs.existsSync(`hero/${p.site}/${p.hero || p.slug}.webp`)) errs.push(`${p.key}: hero/${p.site}/${p.hero || p.slug}.webp not found`);
+  if (!p.art && !textOnly(p) && !fs.existsSync(`hero/${p.site}/${p.hero || p.slug}.webp`)) errs.push(`${p.key}: hero/${p.site}/${p.hero || p.slug}.webp not found`);
 }
 if (planDate >= FRESH_FROM) {
   const others = fs.readdirSync('pins').filter(f => /^\d{4}-\d\d-\d\d\.json$/.test(f) && f !== require('path').basename(file))
     .flatMap(f => (JSON.parse(fs.readFileSync(`pins/${f}`, 'utf8')).pins || []));
-  const usedPhoto = new Set(others.filter(o => !o.art).map(o => `${o.site}/${o.hero || o.slug}`));
+  const usedPhoto = new Set(others.filter(o => !o.art && !textOnly(o)).map(o => `${o.site}/${o.hero || o.slug}`));
   const usedArt = new Set(others.filter(o => o.art).map(o => o.art));
   const bare = l => l.split('?')[0];
   for (const [i, p] of pins.entries()) {
     if (p.art) { if (usedArt.has(p.art)) errs.push(`${p.key}: art ${p.art} was already used by another plan`); }
+    else if (textOnly(p)) { if (others.some(o => textOnly(o) && o.head === p.head)) errs.push(`${p.key}: headline already used on another text card — write a new one`); }
     else if (usedPhoto.has(`${p.site}/${p.hero || p.slug}`)) errs.push(`${p.key}: photo ${p.site}/${p.hero || p.slug} was already used by another plan — make a new one`);
     const t = Date.parse(p.at), from = t - 30 * 86400000;
     const same = others.concat(pins.slice(0, i)).filter(o => bare(o.link) === bare(p.link) && Date.parse(o.at) >= Math.max(from, FRESH_START) && Date.parse(o.at) < t);
@@ -94,7 +103,7 @@ if (planDate >= FRESH_FROM) {
     if (!p.art && planDate >= PAUSED_FROM && p.kind === 'guide' && (PAUSED_SITES.has(p.site) || PAUSED_SLUGS.has(p.slug)))
       errs.push(`${p.key}: ${p.site}/${p.slug} is paused for template pins (no reach in 30-day data) — pick a craft or strong budget guide`);
   }
-  const photos = pins.filter(p => !p.art).map(p => `${p.site}/${p.hero || p.slug}`);
+  const photos = pins.filter(p => !p.art && !textOnly(p)).map(p => `${p.site}/${p.hero || p.slug}`);
   if (new Set(photos).size !== photos.length) errs.push('the same photo appears twice in this plan');
 }
 if (warns.length) console.warn('WARN:\n  ' + warns.join('\n  '));
