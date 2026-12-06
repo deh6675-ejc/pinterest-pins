@@ -11,7 +11,7 @@
 //   cols     ["Left", "Right"] and rows [[label, left, right], ...]   compare
 //   items    ["label", ...]         grid (2-3 words each)
 //   kicker   footer call to action; brand footer name
-// "photolist" also uses the hero photo (top 40%); the others are text-only and need no photo.
+// "photolist" also uses the hero photo (top 36%); the others are text-only and need no photo.
 const LAYOUTS = ['steps', 'checklist', 'tip', 'avoid', 'reference', 'compare', 'grid', 'photolist'];
 const NEEDS_PHOTO = new Set(['photolist']);
 
@@ -76,7 +76,7 @@ function rows(x, pin, T, W, top, bottom, mark) {
     const D = text ? fit(x, String(text), s => `500 ${s}px Inter`, tw, 3, 34, 24) : { size: 0, lines: [] };
     const bh = L.lines.length * L.size * 1.08 + (D.lines.length ? 12 + D.lines.length * D.size * 1.28 : 0);
     // marker
-    if (mark === 'num' || mark === 'tip') { x.fillStyle = T.chip; x.beginPath(); x.arc(pad + 46, cy, 38, 0, 7); x.fill(); x.fillStyle = '#fff'; x.font = '900 40px Montserrat'; x.textAlign = 'center'; x.fillText(String(i + 1).padStart(2, '0'), pad + 46, cy + 14); }
+    if (mark === 'num' || mark === 'tip') { const r = Math.min(38, Math.floor(rowH * 0.32)), fs = Math.round(r * 40 / 38); x.fillStyle = T.chip; x.beginPath(); x.arc(pad + 46, cy, r, 0, 7); x.fill(); x.fillStyle = '#fff'; x.font = `900 ${fs}px Montserrat`; x.textAlign = 'center'; x.fillText(String(i + 1).padStart(2, '0'), pad + 46, cy + fs * 0.35); }
     if (mark === 'check') { x.strokeStyle = T.chip; x.lineWidth = 6; rr(x, pad + 12, cy - 34, 68, 68, 14); x.stroke(); x.beginPath(); x.moveTo(pad + 28, cy); x.lineTo(pad + 42, cy + 16); x.lineTo(pad + 66, cy - 16); x.stroke(); }
     if (mark === 'x') { x.fillStyle = T.accent; x.beginPath(); x.arc(pad + 46, cy, 38, 0, 7); x.fill(); x.strokeStyle = '#fff'; x.lineWidth = 8; x.beginPath(); x.moveTo(pad + 32, cy - 14); x.lineTo(pad + 60, cy + 14); x.moveTo(pad + 60, cy - 14); x.lineTo(pad + 32, cy + 14); x.stroke(); }
     if (mark === 'bar') { x.fillStyle = i % 2 ? T.chip : T.accent; x.fillRect(pad, cy - bh / 2, 10, bh); }
