@@ -4913,5 +4913,10 @@
     "postedAt": "2026-12-12T23:31:21.263Z",
     "board": "Resin Art & DIY Crafts",
     "kind": "guide"
+  },
+  "2026-12-14-08": {
+    "skipped": true,
+    "reason": "direct ratio",
+    "at": "2026-12-13T01:31:12.431Z"
   }
 }
