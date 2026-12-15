@@ -5017,12 +5017,12 @@
   },
   "2026-12-15-01": {
     "failed": true,
-    "attempts": 1,
+    "attempts": 2,
     "status": 500,
     "body": {
       "raw": "Scenario failed to complete."
     },
-    "at": "2026-12-15T15:32:23.778Z",
+    "at": "2026-12-15T15:35:14.090Z",
     "board": "Small Apartment Organization",
     "kind": "guide"
   }
