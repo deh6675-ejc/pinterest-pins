@@ -5014,5 +5014,16 @@
     "postedAt": "2026-12-15T11:31:27.777Z",
     "board": "Cricut & Vinyl Projects",
     "kind": "guide"
+  },
+  "2026-12-15-01": {
+    "failed": true,
+    "attempts": 1,
+    "status": 500,
+    "body": {
+      "raw": "Scenario failed to complete."
+    },
+    "at": "2026-12-15T15:32:23.778Z",
+    "board": "Small Apartment Organization",
+    "kind": "guide"
   }
 }
