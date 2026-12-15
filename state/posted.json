@@ -5036,5 +5036,16 @@
     "at": "2026-12-15T20:04:52.062Z",
     "board": "Small Apartment Organization",
     "kind": "guide"
+  },
+  "2026-12-15-03": {
+    "failed": true,
+    "attempts": 1,
+    "status": 500,
+    "body": {
+      "raw": "Scenario failed to complete."
+    },
+    "at": "2026-12-15T23:31:16.350Z",
+    "board": "Resin Art & DIY Crafts",
+    "kind": "guide"
   }
 }
