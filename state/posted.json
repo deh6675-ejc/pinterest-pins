@@ -5091,5 +5091,16 @@
     "at": "2026-12-16T08:05:03.007Z",
     "board": "Cricut & Vinyl Projects",
     "kind": "guide"
+  },
+  "2026-12-19-09": {
+    "failed": true,
+    "attempts": 1,
+    "status": 500,
+    "body": {
+      "raw": "Scenario failed to complete."
+    },
+    "at": "2026-12-16T12:31:08.748Z",
+    "board": "Cricut & Vinyl Projects",
+    "kind": "direct"
   }
 }
