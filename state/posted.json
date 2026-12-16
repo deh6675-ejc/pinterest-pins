@@ -5124,5 +5124,16 @@
     "at": "2026-12-16T20:04:08.617Z",
     "board": "Small Kitchen Organization",
     "kind": "guide"
+  },
+  "2026-12-16-03": {
+    "failed": true,
+    "attempts": 1,
+    "status": 500,
+    "body": {
+      "raw": "Scenario failed to complete."
+    },
+    "at": "2026-12-16T23:31:15.074Z",
+    "board": "Resin Art & DIY Crafts",
+    "kind": "guide"
   }
 }
