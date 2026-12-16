@@ -5083,12 +5083,12 @@
   },
   "2026-12-15-05": {
     "failed": true,
-    "attempts": 2,
+    "attempts": 3,
     "status": 500,
     "body": {
       "raw": "Scenario failed to complete."
     },
-    "at": "2026-12-16T07:32:23.434Z",
+    "at": "2026-12-16T08:05:03.007Z",
     "board": "Cricut & Vinyl Projects",
     "kind": "guide"
   }
