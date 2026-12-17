@@ -5168,5 +5168,16 @@
     "at": "2026-12-17T08:05:39.690Z",
     "board": "Acrylic Painting & Miniatures",
     "kind": "guide"
+  },
+  "2026-12-16-06": {
+    "failed": true,
+    "attempts": 1,
+    "status": 500,
+    "body": {
+      "raw": "Scenario failed to complete."
+    },
+    "at": "2026-12-17T11:31:24.837Z",
+    "board": "Cricut & Vinyl Projects",
+    "kind": "guide"
   }
 }
