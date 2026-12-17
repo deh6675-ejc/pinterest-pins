@@ -5212,5 +5212,16 @@
     "at": "2026-12-17T18:04:12.616Z",
     "board": "Small Apartment Organization",
     "kind": "guide"
+  },
+  "2026-12-17-02": {
+    "failed": true,
+    "attempts": 1,
+    "status": 500,
+    "body": {
+      "raw": "Scenario failed to complete."
+    },
+    "at": "2026-12-17T19:31:47.187Z",
+    "board": "Small Apartment Organization",
+    "kind": "guide"
   }
 }
