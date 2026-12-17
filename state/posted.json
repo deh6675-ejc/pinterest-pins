@@ -5157,5 +5157,16 @@
     "at": "2026-12-17T04:04:46.286Z",
     "board": "Resin Art & DIY Crafts",
     "kind": "guide"
+  },
+  "2026-12-16-05": {
+    "failed": true,
+    "attempts": 1,
+    "status": 500,
+    "body": {
+      "raw": "Scenario failed to complete."
+    },
+    "at": "2026-12-17T07:30:46.963Z",
+    "board": "Acrylic Painting & Miniatures",
+    "kind": "guide"
   }
 }
