@@ -5182,12 +5182,12 @@
   },
   "2026-12-20-07": {
     "failed": true,
-    "attempts": 2,
+    "attempts": 3,
     "status": 500,
     "body": {
       "raw": "Scenario failed to complete."
     },
-    "at": "2026-12-17T13:32:12.402Z",
+    "at": "2026-12-17T14:03:22.190Z",
     "board": "Cricut & Vinyl Projects",
     "kind": "direct"
   }
