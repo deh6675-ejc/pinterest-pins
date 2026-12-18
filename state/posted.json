@@ -5270,12 +5270,12 @@
   },
   "2026-12-17-05": {
     "failed": true,
-    "attempts": 2,
+    "attempts": 3,
     "status": 500,
     "body": {
       "raw": "Scenario failed to complete."
     },
-    "at": "2026-12-18T07:33:52.834Z",
+    "at": "2026-12-18T08:04:45.775Z",
     "board": "Acrylic Painting & Miniatures",
     "kind": "guide"
   }
