@@ -5259,12 +5259,12 @@
   },
   "2026-12-17-04": {
     "failed": true,
-    "attempts": 1,
+    "attempts": 2,
     "status": 500,
     "body": {
       "raw": "Scenario failed to complete."
     },
-    "at": "2026-12-18T03:31:25.807Z",
+    "at": "2026-12-18T03:32:58.709Z",
     "board": "Resin Art & DIY Crafts",
     "kind": "guide"
   }
