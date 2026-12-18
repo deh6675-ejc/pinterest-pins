@@ -5256,5 +5256,16 @@
     "at": "2026-12-18T02:04:51.334Z",
     "board": "Home Office Organization",
     "kind": "guide"
+  },
+  "2026-12-17-04": {
+    "failed": true,
+    "attempts": 1,
+    "status": 500,
+    "body": {
+      "raw": "Scenario failed to complete."
+    },
+    "at": "2026-12-18T03:31:25.807Z",
+    "board": "Resin Art & DIY Crafts",
+    "kind": "guide"
   }
 }
