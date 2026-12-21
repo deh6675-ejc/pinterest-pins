@@ -1,0 +1,416 @@
+{
+ "date": "2027-01-01",
+ "pins": [
+  {
+   "key": "2027-01-01-01",
+   "at": "2027-01-01T10:30:00-05:00",
+   "site": "budget",
+   "slug": "vertical-storage-ideas-small-spaces",
+   "kind": "guide",
+   "link": "https://budget-small-space-living.daniel-han-5569.chatgpt.site/guides/vertical-storage-ideas-small-spaces",
+   "board": "Small Apartment Organization",
+   "layout": "grid",
+   "eyebrow": "Vertical Storage",
+   "head": "SIX WAYS TO USE THE HEIGHT",
+   "sub": "Vertical storage, kept safe",
+   "items": [
+    "Cabinet level",
+    "Upright papers",
+    "Door pockets",
+    "Compatible stacks",
+    "Supply cart",
+    "One open level"
+   ],
+   "kicker": "Read the full guide",
+   "brand": "Budget Small-Space Living",
+   "title": "Vertical Storage: Six Ways to Use Height in a Small Space Safely",
+   "desc": "Vertical storage in a small space works best with a few safe moves. The guide's list: a cabinet level, upright papers, door pockets, compatible stacks, a supply cart and one open level. Contains affiliate links. #VerticalStorage #SmallSpaces #StorageIdeas",
+   "alt": "Text card titled SIX WAYS TO USE THE HEIGHT. It shows Cabinet level; Upright papers; Door pockets; Compatible stacks; Supply cart; One open level."
+  },
+  {
+   "key": "2027-01-01-02",
+   "at": "2027-01-01T14:30:00-05:00",
+   "site": "budget",
+   "slug": "small-laundry-area-organization",
+   "kind": "guide",
+   "link": "https://budget-small-space-living.daniel-han-5569.chatgpt.site/guides/small-laundry-area-organization",
+   "board": "Renter-Friendly Storage Ideas",
+   "layout": "checklist",
+   "eyebrow": "Laundry Corner",
+   "head": "THE LAUNDRY CORNER, CHECKED",
+   "sub": "Six laundry checks",
+   "items": [
+    [
+     "Draw the working envelope",
+     ""
+    ],
+    [
+     "Give the machine top one job",
+     ""
+    ],
+    [
+     "Choose a cart by retrieval",
+     ""
+    ],
+    [
+     "Keep detergents recognizable",
+     ""
+    ],
+    [
+     "Plan three clothing states",
+     ""
+    ],
+    [
+     "Keep cleanup possible",
+     ""
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "Budget Small-Space Living",
+   "title": "Small Laundry Area Organization: The Six-Step Checklist for a Laundry Corner",
+   "desc": "Small laundry area organization as a checklist: draw the working envelope, give the machine top one job, choose a cart by retrieval, keep detergents recognizable, plan three clothing states and keep cleanup possible. Contains affiliate links. #LaundryCorner #SmallLaundry #ApartmentLaundry",
+   "alt": "Text card titled THE LAUNDRY CORNER, CHECKED. It shows Draw the working envelope; Give the machine top one job; Choose a cart by retrieval; Keep detergents recognizable; Plan three clothing states; Keep cleanup possible."
+  },
+  {
+   "key": "2027-01-01-03",
+   "at": "2027-01-01T18:30:00-05:00",
+   "site": "budget",
+   "slug": "small-living-room-storage-ideas",
+   "kind": "guide",
+   "link": "https://budget-small-space-living.daniel-han-5569.chatgpt.site/guides/small-living-room-storage-ideas",
+   "board": "Small Apartment Organization",
+   "layout": "checklist",
+   "eyebrow": "Living Room",
+   "head": "LIVING ROOM STORAGE, SIGNED OFF",
+   "sub": "Six checks",
+   "items": [
+    [
+     "List what belongs here",
+     ""
+    ],
+    [
+     "Measure the route in use",
+     ""
+    ],
+    [
+     "Dual-purpose piece, both jobs",
+     ""
+    ],
+    [
+     "Depth where it harms least",
+     ""
+    ],
+    [
+     "Open and closed, deliberately",
+     ""
+    ],
+    [
+     "Stability before styling",
+     ""
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "Budget Small-Space Living",
+   "title": "Small Living Room Storage Ideas: A Six-Item Checklist Before Styling",
+   "desc": "Small living room storage ideas are easier to judge with a checklist: list what belongs here, measure the route in use, give a dual-purpose piece both jobs, put depth where it harms least, mix open and closed storage deliberately and check stability before styling. Contains affiliate links. #LivingRoomIdeas #SmallLivingRoom #StorageChecklist",
+   "alt": "Text card titled LIVING ROOM STORAGE, SIGNED OFF. It shows List what belongs here; Measure the route in use; Dual-purpose piece, both jobs; Depth where it harms least; Open and closed, deliberately; Stability before styling."
+  },
+  {
+   "key": "2027-01-01-04",
+   "at": "2027-01-01T22:30:00-05:00",
+   "site": "craft",
+   "slug": "htv-vs-adhesive-vinyl",
+   "kind": "guide",
+   "link": "https://the-craft-refill.daniel-han-5569.chatgpt.site/guides/htv-vs-adhesive-vinyl",
+   "board": "Cricut & Vinyl Projects",
+   "layout": "reference",
+   "eyebrow": "HTV vs Vinyl",
+   "head": "HTV AND VINYL, SIDE BY SIDE",
+   "sub": "Two materials, two methods",
+   "items": [
+    [
+     "HTV",
+     "Compatible heat-safe fabric; label-directed heat application"
+    ],
+    [
+     "Adhesive vinyl",
+     "Compatible smooth hard surfaces; pressure-sensitive adhesive"
+    ],
+    [
+     "HTV tools",
+     "Approved heat tool"
+    ],
+    [
+     "Vinyl tools",
+     "Compatible transfer tools"
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "The Craft Refill",
+   "title": "Cricut Vinyl Tips: HTV and Adhesive Vinyl, What Each One Needs",
+   "desc": "Cricut vinyl tips for choosing between materials: HTV goes on compatible heat-safe fabric with label-directed heat and an approved heat tool, while adhesive vinyl goes on compatible smooth hard surfaces with pressure-sensitive adhesive and compatible transfer tools. Contains affiliate links. #HTVvsVinyl #CricutVinyl #CricutTips",
+   "alt": "Text card titled HTV AND VINYL, SIDE BY SIDE. It shows HTV — Compatible heat-safe fabric; label-directed heat application; Adhesive vinyl — Compatible smooth hard surfaces; pressure-sensitive adhesive; HTV tools — Approved heat tool; Vinyl tools — Compatible transfer tools."
+  },
+  {
+   "key": "2027-01-01-05",
+   "at": "2027-01-02T02:30:00-05:00",
+   "site": "craft",
+   "slug": "resin-molds-release-and-cleanup",
+   "kind": "guide",
+   "link": "https://the-craft-refill.daniel-han-5569.chatgpt.site/guides/resin-molds-release-and-cleanup",
+   "board": "Resin Art & DIY Crafts",
+   "layout": "tip",
+   "eyebrow": "Resin Molds",
+   "head": "FOUR MOLD CHECKS BEFORE POURING",
+   "sub": "Inspect, match, release, demold",
+   "items": [
+    [
+     "Inspect the mold geometry",
+     ""
+    ],
+    [
+     "Confirm material compatibility",
+     ""
+    ],
+    [
+     "Release products only when specified",
+     ""
+    ],
+    [
+     "Demold at the stated cure point",
+     ""
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "The Craft Refill",
+   "title": "Epoxy Resin Tips: Four Mold Checks Before You Pour",
+   "desc": "Epoxy resin tips for molds: inspect the mold geometry, confirm material compatibility, use release products only when specified and demold at the stated cure point. Contains affiliate links. #ResinMolds #EpoxyResin #ResinTips",
+   "alt": "Text card titled FOUR MOLD CHECKS BEFORE POURING. It shows Inspect the mold geometry; Confirm material compatibility; Release products only when specified; Demold at the stated cure point."
+  },
+  {
+   "key": "2027-01-01-06",
+   "at": "2027-01-02T06:30:00-05:00",
+   "site": "craft",
+   "slug": "permanent-vs-removable-vinyl",
+   "kind": "guide",
+   "link": "https://the-craft-refill.daniel-han-5569.chatgpt.site/guides/permanent-vs-removable-vinyl",
+   "board": "Cricut & Vinyl Projects",
+   "layout": "compare",
+   "eyebrow": "Vinyl Choice",
+   "head": "PICK THE VINYL FOR THE SURFACE",
+   "sub": "Permanent or removable",
+   "cols": [
+    "Permanent",
+    "Removable"
+   ],
+   "rows": [
+    [
+     "Project life",
+     "More durable applications",
+     "Short indoor use"
+    ],
+    [
+     "Check first",
+     "Surface, exposure, removal expectations",
+     "Surface finish and display period"
+    ],
+    [
+     "Before buying",
+     "Manufacturer compatibility",
+     "Maker's removal guidance"
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "The Craft Refill",
+   "title": "Permanent vs Removable Vinyl: What to Check for Your Surface",
+   "desc": "Permanent vs removable vinyl comes down to project life and surface. The guide compares what to check first and what to confirm before buying, from manufacturer compatibility to the maker's removal guidance. Contains affiliate links. #PermanentVinyl #RemovableVinyl #VinylCrafts",
+   "alt": "Text card titled PICK THE VINYL FOR THE SURFACE. It compares Permanent and Removable: Project life / More durable applications / Short indoor use; Check first / Surface, exposure, removal expectations / Surface finish and display period; Before buying / Manufacturer compatibility / Maker's removal guidance."
+  },
+  {
+   "key": "2027-01-01-08",
+   "at": "2027-01-01T16:30:00-05:00",
+   "site": "budget",
+   "slug": "tiny-closet-organization-renters",
+   "kind": "guide",
+   "link": "https://budget-small-space-living.daniel-han-5569.chatgpt.site/guides/tiny-closet-organization-renters",
+   "board": "Small Bedroom & Closet Organization",
+   "layout": "steps",
+   "eyebrow": "Tiny Closet",
+   "head": "ONE ROD, SIX STEPS TO TIDY",
+   "sub": "Edit, measure, then buy",
+   "items": [
+    [
+     "Calculate the working wardrobe",
+     ""
+    ],
+    [
+     "Measure the closet as separate zones",
+     ""
+    ],
+    [
+     "Edit the hanging category",
+     ""
+    ],
+    [
+     "Lower half, no building in",
+     ""
+    ],
+    [
+     "Top shelf for light categories",
+     ""
+    ],
+    [
+     "Stop the closet refilling invisibly",
+     ""
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "Budget Small-Space Living",
+   "title": "Small Closet Organization: Six Steps for a One-Rod Rental Closet",
+   "desc": "Small closet organization in a rental closet takes six steps. Calculate the working wardrobe, measure the closet as separate zones, edit the hanging category, use the lower half without building in, keep the top shelf for light categories and stop the closet refilling invisibly. Contains affiliate links. #TinyCloset #RenterCloset #ClosetSteps",
+   "alt": "Text card titled ONE ROD, SIX STEPS TO TIDY. It shows Calculate the working wardrobe; Measure the closet as separate zones; Edit the hanging category; Lower half, no building in; Top shelf for light categories; Stop the closet refilling invisibly."
+  },
+  {
+   "key": "2027-01-01-09",
+   "at": "2027-01-01T20:30:00-05:00",
+   "site": "budget",
+   "slug": "over-the-door-storage-ideas",
+   "kind": "guide",
+   "link": "https://budget-small-space-living.daniel-han-5569.chatgpt.site/guides/over-the-door-storage-ideas",
+   "board": "Renter-Friendly Storage Ideas",
+   "layout": "tip",
+   "eyebrow": "Door Storage",
+   "head": "KNOW WHERE NOT TO HANG",
+   "sub": "Over-the-door limits",
+   "items": [
+    [
+     "Fire doors and required exits",
+     ""
+    ],
+    [
+     "Ventilation",
+     ""
+    ],
+    [
+     "Locks and handles",
+     ""
+    ],
+    [
+     "A door that cannot latch",
+     "Use a freestanding alternative"
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "Budget Small-Space Living",
+   "title": "Over the Door Storage: Where Not to Hang an Organizer, Four Limits",
+   "desc": "Over the door storage has four limits in the guide: fire doors and required exits, ventilation, locks and handles, and a door that cannot latch. In that last case, use a freestanding alternative. Contains affiliate links. #OverTheDoorStorage #DoorOrganizer #RenterSafe",
+   "alt": "Text card titled KNOW WHERE NOT TO HANG. It shows Fire doors and required exits; Ventilation; Locks and handles; A door that cannot latch — Use a freestanding alternative."
+  },
+  {
+   "key": "2027-01-01-10",
+   "at": "2027-01-02T00:30:00-05:00",
+   "site": "craft",
+   "slug": "acrylic-paint-starter-palette",
+   "kind": "guide",
+   "link": "https://the-craft-refill.daniel-han-5569.chatgpt.site/guides/acrylic-paint-starter-palette",
+   "board": "Acrylic Painting & Miniatures",
+   "layout": "steps",
+   "eyebrow": "Starter Palette",
+   "head": "FIVE STEPS TO A STARTER PALETTE",
+   "sub": "Format, roles, swatches",
+   "items": [
+    [
+     "Choose the painting format",
+     ""
+    ],
+    [
+     "Start with mixing roles",
+     ""
+    ],
+    [
+     "Make a swatch card",
+     ""
+    ],
+    [
+     "Control consistency",
+     ""
+    ],
+    [
+     "Track what empties",
+     ""
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "The Craft Refill",
+   "title": "Acrylic Painting for Beginners: Five Steps to Build a Starter Palette",
+   "desc": "Acrylic painting for beginners starts with a palette plan. Choose the painting format, start with mixing roles, make a swatch card, control consistency and track what empties. Contains affiliate links. #AcrylicPalette #PaintingForBeginners #AcrylicTips",
+   "alt": "Text card titled FIVE STEPS TO A STARTER PALETTE. It shows Choose the painting format; Start with mixing roles; Make a swatch card; Control consistency; Track what empties."
+  },
+  {
+   "key": "2027-01-01-11",
+   "at": "2027-01-02T04:30:00-05:00",
+   "site": "budget",
+   "slug": "small-pantry-organization-renters",
+   "kind": "guide",
+   "link": "https://budget-small-space-living.daniel-han-5569.chatgpt.site/guides/small-pantry-organization-renters",
+   "board": "Small Kitchen Organization",
+   "layout": "reference",
+   "eyebrow": "Rental Pantry",
+   "head": "FIVE PANTRY MOVES THAT STICK",
+   "sub": "One rotation direction",
+   "items": [
+    [
+     "Inventory by meal role",
+     ""
+    ],
+    [
+     "Tall and short on different shelves",
+     ""
+    ],
+    [
+     "One front-to-back rotation",
+     ""
+    ],
+    [
+     "Dates as information",
+     ""
+    ],
+    [
+     "A grocery arrival routine",
+     ""
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "Budget Small-Space Living",
+   "title": "Small Pantry Organization: Five Moves, From a Meal-Role Inventory to a Grocery Routine",
+   "desc": "Small pantry organization in a rental can be five moves: inventory by meal role, put tall and short items on different shelves, keep one front-to-back rotation, treat dates as information and build a grocery arrival routine. Contains affiliate links. #PantryReset #RentalPantry #SmallPantry",
+   "alt": "Text card titled FIVE PANTRY MOVES THAT STICK. It shows Inventory by meal role; Tall and short on different shelves; One front-to-back rotation; Dates as information; A grocery arrival routine."
+  },
+  {
+   "key": "2027-01-01-12",
+   "at": "2027-01-02T08:30:00-05:00",
+   "site": "craft",
+   "slug": "resin-coaster-beginner-guide",
+   "kind": "guide",
+   "link": "https://the-craft-refill.daniel-han-5569.chatgpt.site/guides/resin-coaster-beginner-guide",
+   "board": "Resin Art & DIY Crafts",
+   "layout": "grid",
+   "eyebrow": "Resin Coasters",
+   "head": "A COASTER SET, SIX CHECKS",
+   "sub": "Six checks",
+   "items": [
+    "One design approved",
+    "Resin fits depth",
+    "Test before batch",
+    "Cure dates reserved",
+    "Flat, smooth edges",
+    "Matching care card"
+   ],
+   "kicker": "Read the full guide",
+   "brand": "The Craft Refill",
+   "title": "Resin Art for Beginners: Six Checks for a Coaster Set",
+   "desc": "Resin art for beginners can include a coaster set with a short check: one design approved, resin that fits the depth, a test before the batch, cure dates reserved, flat and smooth edges and a matching care card. Contains affiliate links. #ResinCoasters #ResinArt #BeginnerResin",
+   "alt": "Text card titled A COASTER SET, SIX CHECKS. It shows One design approved; Resin fits depth; Test before batch; Cure dates reserved; Flat, smooth edges; Matching care card."
+  }
+ ]
+}
