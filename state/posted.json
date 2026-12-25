@@ -6072,432 +6072,486 @@
     "csvReservedUTC": "2026-12-29T15:30:00Z",
     "board": "Renter-Friendly Storage Ideas",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-29-02": {
     "csvReservedUTC": "2026-12-29T19:30:00Z",
     "board": "Small Apartment Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-29-03": {
     "csvReservedUTC": "2026-12-29T23:30:00Z",
     "board": "Renter-Friendly Storage Ideas",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-29-04": {
     "csvReservedUTC": "2026-12-30T03:30:00Z",
     "board": "Cricut & Vinyl Projects",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-29-05": {
     "csvReservedUTC": "2026-12-30T07:30:00Z",
     "board": "Cricut & Vinyl Projects",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-29-06": {
     "csvReservedUTC": "2026-12-30T11:30:00Z",
     "board": "Resin Art & DIY Crafts",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-29-07": {
     "csvReservedUTC": "2026-12-29T17:30:00Z",
     "board": "Renter-Friendly Storage Ideas",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-29-08": {
     "csvReservedUTC": "2026-12-29T21:30:00Z",
     "board": "Small Bedroom & Closet Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-29-09": {
     "csvReservedUTC": "2026-12-30T01:30:00Z",
     "board": "Acrylic Painting & Miniatures",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-29-10": {
     "csvReservedUTC": "2026-12-30T05:30:00Z",
     "board": "Resin Art & DIY Crafts",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-29-11": {
     "csvReservedUTC": "2026-12-30T09:30:00Z",
     "board": "Small Kitchen Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-29-12": {
     "csvReservedUTC": "2026-12-30T13:30:00Z",
     "board": "Acrylic Painting & Miniatures",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-30-01": {
     "csvReservedUTC": "2026-12-30T15:30:00Z",
     "board": "Small Apartment Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-30-02": {
     "csvReservedUTC": "2026-12-30T19:30:00Z",
     "board": "Small Apartment Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-30-03": {
     "csvReservedUTC": "2026-12-30T23:30:00Z",
     "board": "Small Bedroom & Closet Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-30-04": {
     "csvReservedUTC": "2026-12-31T03:30:00Z",
     "board": "Cricut & Vinyl Projects",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-30-05": {
     "csvReservedUTC": "2026-12-31T07:30:00Z",
     "board": "Cricut & Vinyl Projects",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-30-06": {
     "csvReservedUTC": "2026-12-31T11:30:00Z",
     "board": "Resin Art & DIY Crafts",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-30-07": {
     "csvReservedUTC": "2026-12-30T17:30:00Z",
     "board": "Small Bedroom & Closet Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-30-08": {
     "csvReservedUTC": "2026-12-30T21:30:00Z",
     "board": "Renter-Friendly Storage Ideas",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-30-10": {
     "csvReservedUTC": "2026-12-31T05:30:00Z",
     "board": "Resin Art & DIY Crafts",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-30-11": {
     "csvReservedUTC": "2026-12-31T09:30:00Z",
     "board": "Acrylic Painting & Miniatures",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-30-12": {
     "csvReservedUTC": "2026-12-31T13:30:00Z",
     "board": "Small Apartment Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-31-01": {
     "csvReservedUTC": "2026-12-31T15:30:00Z",
     "board": "Small Apartment Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-31-02": {
     "csvReservedUTC": "2026-12-31T19:30:00Z",
     "board": "Small Apartment Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-31-03": {
     "csvReservedUTC": "2026-12-31T23:30:00Z",
     "board": "Acrylic Painting & Miniatures",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-31-04": {
     "csvReservedUTC": "2027-01-01T03:30:00Z",
     "board": "Cricut & Vinyl Projects",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-31-05": {
     "csvReservedUTC": "2027-01-01T07:30:00Z",
     "board": "Cricut & Vinyl Projects",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-31-06": {
     "csvReservedUTC": "2027-01-01T11:30:00Z",
     "board": "Small Bedroom & Closet Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-31-07": {
     "csvReservedUTC": "2026-12-31T17:30:00Z",
     "board": "Small Bedroom & Closet Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-31-10": {
     "csvReservedUTC": "2027-01-01T05:30:00Z",
     "board": "Resin Art & DIY Crafts",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2026-12-31-12": {
     "csvReservedUTC": "2027-01-01T13:30:00Z",
     "board": "Cricut & Vinyl Projects",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-01-01": {
     "csvReservedUTC": "2027-01-01T15:30:00Z",
     "board": "Small Apartment Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-01-02": {
     "csvReservedUTC": "2027-01-01T19:30:00Z",
     "board": "Renter-Friendly Storage Ideas",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-01-03": {
     "csvReservedUTC": "2027-01-01T23:30:00Z",
     "board": "Small Apartment Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-01-04": {
     "csvReservedUTC": "2027-01-02T03:30:00Z",
     "board": "Cricut & Vinyl Projects",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-01-05": {
     "csvReservedUTC": "2027-01-02T07:30:00Z",
     "board": "Resin Art & DIY Crafts",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-01-06": {
     "csvReservedUTC": "2027-01-02T11:30:00Z",
     "board": "Cricut & Vinyl Projects",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-01-08": {
     "csvReservedUTC": "2027-01-01T21:30:00Z",
     "board": "Small Bedroom & Closet Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-01-09": {
     "csvReservedUTC": "2027-01-02T01:30:00Z",
     "board": "Renter-Friendly Storage Ideas",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-01-10": {
     "csvReservedUTC": "2027-01-02T05:30:00Z",
     "board": "Acrylic Painting & Miniatures",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-01-11": {
     "csvReservedUTC": "2027-01-02T09:30:00Z",
     "board": "Small Kitchen Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-01-12": {
     "csvReservedUTC": "2027-01-02T13:30:00Z",
     "board": "Resin Art & DIY Crafts",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-02-01": {
     "csvReservedUTC": "2027-01-02T15:30:00Z",
     "board": "Small Apartment Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-02-02": {
     "csvReservedUTC": "2027-01-02T19:30:00Z",
     "board": "Acrylic Painting & Miniatures",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-02-03": {
     "csvReservedUTC": "2027-01-02T23:30:00Z",
     "board": "Small Apartment Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-02-04": {
     "csvReservedUTC": "2027-01-03T03:30:00Z",
     "board": "Small Bedroom & Closet Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-02-05": {
     "csvReservedUTC": "2027-01-03T07:30:00Z",
     "board": "Resin Art & DIY Crafts",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-02-06": {
     "csvReservedUTC": "2027-01-03T11:30:00Z",
     "board": "Cricut & Vinyl Projects",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-02-07": {
     "csvReservedUTC": "2027-01-02T17:30:00Z",
     "board": "Small Bedroom & Closet Organization",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-02-08": {
     "csvReservedUTC": "2027-01-02T21:30:00Z",
     "board": "Renter-Friendly Storage Ideas",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-02-10": {
     "csvReservedUTC": "2027-01-03T05:30:00Z",
     "board": "Cricut & Vinyl Projects",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-02-11": {
     "csvReservedUTC": "2027-01-03T09:30:00Z",
     "board": "Acrylic Painting & Miniatures",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   },
   "2027-01-02-12": {
     "csvReservedUTC": "2027-01-03T13:30:00Z",
     "board": "Resin Art & DIY Crafts",
     "kind": "guide",
-    "nativeStatus": "CSV_PREPARED",
+    "nativeStatus": "SCHEDULED_VERIFIED",
     "priorMakeFailure": false,
-    "failed": false
+    "failed": false,
+    "verifiedAt": "2026-12-25T16:40:00Z"
   }
 }
