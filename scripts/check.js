@@ -61,11 +61,11 @@ for (const p of pins) {
 // From FRESH_FROM on: a template pin needs a photo no other plan has used, an art pin needs art no
 // other plan has used, and a link may appear at most LINK_CAP times in any 30 days.
 // Revised 2026-10-29 (click-improvement, approved): Pinterest counts a new image on the same URL as a
-// fresh pin, so only uses from the fresh-photo era (FRESH_START on) count toward the cap, the cap is 6,
+// fresh pin, so only uses from the fresh-photo era (FRESH_START on) count toward the cap, the cap is 8 (raised from 6 on 2026-12-26, owner approved: 10 pins/day test 1/3-1/16),
 // and the same link needs MIN_GAP_H hours between slots. Links in PAUSED_SLUGS (30-day data
 // 2026-09-28..10-28: 1-5 impressions per pin, 0 outbound clicks) may not be used by template pins in
 // plans from PAUSED_FROM on; art pins (hand-made gift/infographic pins) are exempt.
-const FRESH_FROM = '2026-11-04', LINK_CAP_FROM = '2026-11-15', LINK_CAP = 6, MIN_GAP_H = 72;
+const FRESH_FROM = '2026-11-04', LINK_CAP_FROM = '2026-11-15', LINK_CAP = 8, MIN_GAP_H = 72;
 const FRESH_START = Date.parse('2026-11-04T00:00:00-05:00');
 const PAUSED_FROM = '2026-11-05';
 const PAUSED_SLUGS = new Set(['small-home-office-organization', 'small-bathroom-storage-no-drilling',
