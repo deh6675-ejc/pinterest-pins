@@ -6553,5 +6553,77 @@
     "priorMakeFailure": false,
     "failed": false,
     "verifiedAt": "2026-12-25T16:40:00Z"
+  },
+  "2027-01-03-01": {
+    "csvReservedUTC": "2027-01-03T15:30:00Z",
+    "board": "Small Apartment Organization",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-03-07": {
+    "csvReservedUTC": "2027-01-03T17:30:00Z",
+    "board": "Renter-Friendly Storage Ideas",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-03-02": {
+    "csvReservedUTC": "2027-01-03T19:30:00Z",
+    "board": "Small Bedroom & Closet Organization",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-03-08": {
+    "csvReservedUTC": "2027-01-03T21:30:00Z",
+    "board": "Renter-Friendly Storage Ideas",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-03-09": {
+    "csvReservedUTC": "2027-01-03T22:30:00Z",
+    "board": "Resin Art & DIY Crafts",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-03-03": {
+    "csvReservedUTC": "2027-01-03T23:30:00Z",
+    "board": "Small Apartment Organization",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-03-04": {
+    "csvReservedUTC": "2027-01-04T03:30:00Z",
+    "board": "Acrylic Painting & Miniatures",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-03-05": {
+    "csvReservedUTC": "2027-01-04T07:30:00Z",
+    "board": "Resin Art & DIY Crafts",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-03-06": {
+    "csvReservedUTC": "2027-01-04T11:30:00Z",
+    "board": "Cricut & Vinyl Projects",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
   }
 }
