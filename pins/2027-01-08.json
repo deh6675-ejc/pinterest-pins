@@ -1,0 +1,365 @@
+{
+ "date": "2027-01-08",
+ "pins": [
+  {
+   "key": "2027-01-08-01",
+   "at": "2027-01-08T10:30:00-05:00",
+   "site": "craft",
+   "slug": "resin-art-for-beginners",
+   "kind": "guide",
+   "link": "https://the-craft-refill.daniel-han-5569.chatgpt.site/guides/resin-art-for-beginners",
+   "board": "Resin Art & DIY Crafts",
+   "layout": "steps",
+   "eyebrow": "First Pour",
+   "head": "NEW RESIN KIT? FIVE THINGS FIRST",
+   "sub": "Before the bottles open",
+   "items": [
+    [
+     "Prepare a dedicated work surface",
+     ""
+    ],
+    [
+     "Read the measuring method twice",
+     ""
+    ],
+    [
+     "Treat mixing as a planned stage",
+     ""
+    ],
+    [
+     "Respect working and curing conditions",
+     ""
+    ],
+    [
+     "Plan finishing before you need it",
+     ""
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "The Craft Refill",
+   "title": "Resin Art for Beginners: Five Things to Do Before Opening a Gifted Resin Kit",
+   "desc": "Resin art for beginners goes better when the first piece is shallow and simple. Keep the work area away from food, children and pets, and keep resin and hardener from the same system together. Check whether the label measures by volume or weight, then measure to match. Do not touch the piece to test readiness, because that can damage the surface. Contains affiliate links. #ResinArt #FirstPour #BeginnerResin",
+   "alt": "Dark purple and cream card titled NEW RESIN KIT? FIVE THINGS FIRST. It shows Prepare a dedicated work surface; Read the measuring method twice; Treat mixing as a planned stage; Respect working and curing conditions; Plan finishing before you need it."
+  },
+  {
+   "key": "2027-01-08-07",
+   "at": "2027-01-08T12:30:00-05:00",
+   "site": "budget",
+   "slug": "vertical-storage-ideas-small-spaces",
+   "kind": "guide",
+   "link": "https://budget-small-space-living.daniel-han-5569.chatgpt.site/guides/vertical-storage-ideas-small-spaces",
+   "board": "Small Apartment Organization",
+   "layout": "checklist",
+   "eyebrow": "Vertical Storage",
+   "head": "GOING VERTICAL? FIVE SAFETY LINES",
+   "sub": "Loads before layers",
+   "items": [
+    [
+     "Usable height and retrieval path measured",
+     ""
+    ],
+    [
+     "Combined loads checked",
+     ""
+    ],
+    [
+     "Stacking and anti-tip instructions followed",
+     ""
+    ],
+    [
+     "Heavier objects kept low",
+     ""
+    ],
+    [
+     "Ventilation, exits, cleaning access protected",
+     ""
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "Budget Small-Space Living",
+   "title": "Vertical Storage: Five Safety Checks Before You Stack Anything Higher",
+   "desc": "Vertical storage adds space only when the loads are known. Check the combined load on shelves, rods, furniture and organizers before adding a layer. With a hanging organizer, verify the rod can hold its total weight, and confirm a door still closes and latches with pockets loaded. Keep heavier objects low, and protect ventilation, exits and cleaning access instead of filling every inch. Contains affiliate links. #VerticalStorage #SmallSpaces #SafeStorage",
+   "alt": "Teal and cream card titled GOING VERTICAL? FIVE SAFETY LINES. It shows Usable height and retrieval path measured; Combined loads checked; Stacking and anti-tip instructions followed; Heavier objects kept low; Ventilation, exits, cleaning access protected."
+  },
+  {
+   "key": "2027-01-08-02",
+   "at": "2027-01-08T14:30:00-05:00",
+   "site": "craft",
+   "slug": "htv-vs-adhesive-vinyl",
+   "kind": "guide",
+   "link": "https://the-craft-refill.daniel-han-5569.chatgpt.site/guides/htv-vs-adhesive-vinyl",
+   "board": "Cricut & Vinyl Projects",
+   "layout": "compare",
+   "eyebrow": "HTV vs Vinyl",
+   "head": "HTV VS ADHESIVE: THE SHORT TABLE",
+   "sub": "Four rows",
+   "cols": [
+    "HTV",
+    "Adhesive vinyl"
+   ],
+   "rows": [
+    [
+     "Goes on",
+     "Compatible heat-safe fabric",
+     "Compatible smooth hard surfaces"
+    ],
+    [
+     "How it sticks",
+     "Label-directed heat application",
+     "Pressure-sensitive adhesive"
+    ],
+    [
+     "Remove later?",
+     "Follow product instructions",
+     "Check removable-product label"
+    ],
+    [
+     "Watch out for",
+     "Fabric and heat limits",
+     "Surface and coating limits"
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "The Craft Refill",
+   "title": "Cricut Vinyl Tips: HTV vs Adhesive Vinyl in Four Rows, Removal Included",
+   "desc": "Cricut vinyl tips get simpler with one table. HTV goes on compatible heat-safe fabric with label-directed heat, while adhesive vinyl sticks by pressure to compatible smooth hard surfaces. Before applying to a storage bin, confirm the plastic type and texture against the vinyl label. On a rented or valuable surface, test an inconspicuous area first and check the removable-product label. Contains affiliate links. #HTVvsVinyl #CricutVinyl #VinylCrafts",
+   "alt": "Dark green and cream card titled HTV VS ADHESIVE: THE SHORT TABLE. It compares HTV and Adhesive vinyl: Goes on: Compatible heat-safe fabric, Compatible smooth hard surfaces; How it sticks: Label-directed heat application, Pressure-sensitive adhesive; Remove later?: Follow product instructions, Check removable-product label; Watch out for: Fabric and heat limits, Surface and coating limits."
+  },
+  {
+   "key": "2027-01-08-08",
+   "at": "2027-01-08T16:30:00-05:00",
+   "site": "budget",
+   "slug": "over-the-door-storage-ideas",
+   "kind": "guide",
+   "link": "https://budget-small-space-living.daniel-han-5569.chatgpt.site/guides/over-the-door-storage-ideas",
+   "board": "Renter-Friendly Storage Ideas",
+   "layout": "reference",
+   "eyebrow": "Door Storage",
+   "head": "DOOR ORGANIZER FIT TEST",
+   "sub": "Five points",
+   "items": [
+    [
+     "Door thickness, clearance, swing checked",
+     ""
+    ],
+    [
+     "Total load limit confirmed",
+     ""
+    ],
+    [
+     "Exits, vents, locks unobstructed",
+     ""
+    ],
+    [
+     "Padding inspected, lease followed",
+     ""
+    ],
+    [
+     "Freestanding alternative if no latch",
+     ""
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "Budget Small-Space Living",
+   "title": "Over the Door Storage: A Five-Point Fit Test Before You Hang an Organizer",
+   "desc": "Over the door storage should pass a fit test first. Check the door thickness, the top clearance, the organizer depth and every stage of the swing. Confirm the total load limit and any restriction for the door type, and inspect the contact padding. Never trim the door, remove hardware or force the latch; if it cannot close normally, choose a freestanding alternative. Contains affiliate links. #OverTheDoorStorage #DoorOrganizer #RenterSafe",
+   "alt": "Navy and cream card titled DOOR ORGANIZER FIT TEST. It shows Door thickness, clearance, swing checked; Total load limit confirmed; Exits, vents, locks unobstructed; Padding inspected, lease followed; Freestanding alternative if no latch."
+  },
+  {
+   "key": "2027-01-08-03",
+   "at": "2027-01-08T18:30:00-05:00",
+   "site": "budget",
+   "slug": "small-apartment-storage-ideas",
+   "kind": "guide",
+   "link": "https://budget-small-space-living.daniel-han-5569.chatgpt.site/guides/small-apartment-storage-ideas",
+   "board": "Small Apartment Organization",
+   "layout": "tip",
+   "eyebrow": "Apartment Storage",
+   "head": "FIVE FIXES FOR VISIBLE CLUTTER",
+   "sub": "From the 17 ideas",
+   "items": [
+    [
+     "A shelf into two visible levels",
+     ""
+    ],
+    [
+     "A single paper inbox",
+     ""
+    ],
+    [
+     "Shoes inside a visible boundary",
+     ""
+    ],
+    [
+     "Cables at the point of use",
+     ""
+    ],
+    [
+     "Bags inside one reusable bag",
+     ""
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "Budget Small-Space Living",
+   "title": "Small Apartment Organization: Five Small Fixes for Clutter You Can See",
+   "desc": "Small apartment organization is mostly about what stays in view. Test each routine with a box or basket you already own before ordering anything new. Avoid layouts that make you lift several items to reach one. Let wet shoes dry openly and clean the tray often, and keep cleaning chemicals in their labeled original packaging behind existing doors. Contains affiliate links. #ApartmentStorage #SmallApartment #ClutterFree",
+   "alt": "Plum and cream card titled FIVE FIXES FOR VISIBLE CLUTTER. It shows A shelf into two visible levels; A single paper inbox; Shoes inside a visible boundary; Cables at the point of use; Bags inside one reusable bag."
+  },
+  {
+   "key": "2027-01-08-04",
+   "at": "2027-01-08T22:30:00-05:00",
+   "site": "budget",
+   "slug": "dorm-room-storage-ideas",
+   "kind": "guide",
+   "link": "https://budget-small-space-living.daniel-han-5569.chatgpt.site/guides/dorm-room-storage-ideas",
+   "board": "Small Bedroom & Closet Organization",
+   "layout": "avoid",
+   "eyebrow": "Dorm Rooms",
+   "head": "THREE DORM SHORTCUTS TO SKIP",
+   "sub": "Rules before storage",
+   "items": [
+    [
+     "Improvised risers",
+     ""
+    ],
+    [
+     "Stacking unconnected furniture",
+     ""
+    ],
+    [
+     "Hanging from sprinklers or pipes",
+     ""
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "Budget Small-Space Living",
+   "title": "Dorm Room Storage Ideas: Three Shortcuts to Skip When You Move Back In",
+   "desc": "Dorm room storage ideas have to pass the housing rules first, so mark each planned item yes, no or ask before buying. Measure with the supplied furniture in place and skip improvised risers. Do not stack furniture pieces unless the maker designed them to connect, and never hang anything from sprinklers, pipes or smoke detectors. Pick laundry containers for the carrying route, not maximum capacity. Contains affiliate links. #DormRoom #DormStorage #CollegeLiving",
+   "alt": "Brown and cream card titled THREE DORM SHORTCUTS TO SKIP. It shows Improvised risers; Stacking unconnected furniture; Hanging from sprinklers or pipes."
+  },
+  {
+   "key": "2027-01-08-09",
+   "at": "2027-01-09T01:30:00-05:00",
+   "site": "budget",
+   "slug": "tiny-closet-organization-renters",
+   "kind": "guide",
+   "link": "https://budget-small-space-living.daniel-han-5569.chatgpt.site/guides/tiny-closet-organization-renters",
+   "board": "Small Bedroom & Closet Organization",
+   "layout": "compare",
+   "eyebrow": "Tiny Closet",
+   "head": "FOUR CLOSET ZONES, ONE JOB EACH",
+   "sub": "Assign before you shop",
+   "cols": [
+    "Put here",
+    "Measure first"
+   ],
+   "rows": [
+    [
+     "High shelf",
+     "Light seasonal bins",
+     "Reach and bin weight"
+    ],
+    [
+     "Rod",
+     "Clothes that crease",
+     "Rod width"
+    ],
+    [
+     "Under short garments",
+     "Low drawers or shoe rack",
+     "The garment drop"
+    ],
+    [
+     "Floor",
+     "Heavy items",
+     "Door track clearance"
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "Budget Small-Space Living",
+   "title": "Small Closet Organization: Four Zones in a Tiny Closet and What to Measure for Each",
+   "desc": "Small closet organization in a rental starts with a sketch of four zones: high shelf, rod, the space under short garments and the floor. Record rod width, shelf height, floor width, door clearance and the drop below short garments. Note where baseboards, hinges or sliding doors reduce depth. Give each zone a purpose before you shop, and keep heavy items on the floor. Contains affiliate links. #TinyCloset #ClosetOrganization #RenterFriendly",
+   "alt": "Dark green and cream card titled FOUR CLOSET ZONES, ONE JOB EACH. It compares Put here and Measure first: High shelf: Light seasonal bins, Reach and bin weight; Rod: Clothes that crease, Rod width; Under short garments: Low drawers or shoe rack, The garment drop; Floor: Heavy items, Door track clearance."
+  },
+  {
+   "key": "2027-01-08-05",
+   "at": "2027-01-09T02:30:00-05:00",
+   "site": "craft",
+   "slug": "resin-keychain-beginner-guide",
+   "kind": "guide",
+   "link": "https://the-craft-refill.daniel-han-5569.chatgpt.site/guides/resin-keychain-beginner-guide",
+   "board": "Resin Art & DIY Crafts",
+   "layout": "steps",
+   "eyebrow": "Resin Keychains",
+   "head": "ONE EASY KEYCHAIN METHOD",
+   "sub": "Five steps",
+   "items": [
+    [
+     "Plan the dry layout",
+     ""
+    ],
+    [
+     "Measure by the label",
+     ""
+    ],
+    [
+     "Fill the prepared mold",
+     ""
+    ],
+    [
+     "Cure as directed",
+     ""
+    ],
+    [
+     "Check the finished connection",
+     ""
+    ]
+   ],
+   "kicker": "Read the full guide",
+   "brand": "The Craft Refill",
+   "title": "Resin Art for Beginners: One Keychain Method in Five Steps",
+   "desc": "Resin art for beginners is easier to repeat with one method. Plan the dry layout first, keeping a flower clear of the rim and the hanging hole. Stay within the pigment loading limit on the label, and test tints in a spare cavity because they look darker once cured. Do not attach the piece to keys while loose decoration or a rough rim remains. Contains affiliate links. #ResinKeychain #ResinArt #BeginnerResin",
+   "alt": "Dark purple and cream card titled ONE EASY KEYCHAIN METHOD. It shows Plan the dry layout; Measure by the label; Fill the prepared mold; Cure as directed; Check the finished connection."
+  },
+  {
+   "key": "2027-01-08-10",
+   "at": "2027-01-09T04:30:00-05:00",
+   "site": "craft",
+   "slug": "epoxy-resin-kit-size-calculator",
+   "kind": "guide",
+   "link": "https://the-craft-refill.daniel-han-5569.chatgpt.site/guides/epoxy-resin-kit-size-calculator",
+   "board": "Resin Art & DIY Crafts",
+   "layout": "full",
+   "head": "BEFORE YOU ORDER A KIT",
+   "sub": "How much resin you need",
+   "kicker": "Read the full guide",
+   "brand": "The Craft Refill",
+   "title": "How Much Resin Do I Need? A Six-Line Check Before You Order a Kit",
+   "desc": "How much resin do I need is easier to answer after six quick checks. Read the current label and Safety Data Sheet for mix ratio, working time and pour depth. Estimate mold volume with a maker-approved method, and let the mold dry completely before resin goes in. Convert the kit's usable amount into the unit of your planned mix, then count full pours and round down. Contains affiliate links. #ResinCalculator #EpoxyResin #ResinCrafts",
+   "size": "tall",
+   "hero": "epoxy-resin-kit-size-calculator--20270101-01",
+   "cropX": 0.5,
+   "alt": "A top-down view of a light wooden desk with two clear unlabeled bottles, two measuring cups, round silicone coaster molds, a calculator and a blank notebook, under the headline BEFORE YOU ORDER A KIT."
+  },
+  {
+   "key": "2027-01-08-06",
+   "at": "2027-01-09T06:30:00-05:00",
+   "site": "craft",
+   "slug": "cricut-vinyl-for-beginners",
+   "kind": "guide",
+   "link": "https://the-craft-refill.daniel-han-5569.chatgpt.site/guides/cricut-vinyl-for-beginners",
+   "board": "Cricut & Vinyl Projects",
+   "layout": "full",
+   "head": "YOUR FIRST DECAL, UNHURRIED",
+   "sub": "Cricut vinyl basics",
+   "kicker": "Read the full guide",
+   "brand": "The Craft Refill",
+   "title": "Cricut Vinyl Tips: Four Easy Misses on a First Decal With a New Machine",
+   "desc": "Cricut vinyl tips for a new machine begin with a small test cut on the actual material before the full design. Measure the usable area, including curves and handles, not just the mat size. Test the transfer tape on a small area before removing the whole backing. Do not call a decal dishwasher-safe unless the product instructions specifically support it. Contains affiliate links. #CricutBeginner #FirstDecal #CricutVinyl",
+   "size": "tall",
+   "hero": "cricut-vinyl-for-beginners--20270101-02",
+   "cropX": 0.5,
+   "alt": "A white ceramic mug and five rolled sheets of colored vinyl beside a wooden-handled hook on a wooden desk, under the headline YOUR FIRST DECAL, UNHURRIED."
+  }
+ ]
+}
