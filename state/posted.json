@@ -6967,5 +6967,85 @@
     "priorMakeFailure": false,
     "failed": false,
     "verifiedAt": "2026-12-31T18:43:29Z"
+  },
+  "2027-01-08-01": {
+    "csvReservedUTC": "2027-01-08T15:30:00Z",
+    "board": "Resin Art & DIY Crafts",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-08-07": {
+    "csvReservedUTC": "2027-01-08T17:30:00Z",
+    "board": "Small Apartment Organization",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-08-02": {
+    "csvReservedUTC": "2027-01-08T19:30:00Z",
+    "board": "Cricut & Vinyl Projects",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-08-08": {
+    "csvReservedUTC": "2027-01-08T21:30:00Z",
+    "board": "Renter-Friendly Storage Ideas",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-08-03": {
+    "csvReservedUTC": "2027-01-08T23:30:00Z",
+    "board": "Small Apartment Organization",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-08-04": {
+    "csvReservedUTC": "2027-01-09T03:30:00Z",
+    "board": "Small Bedroom & Closet Organization",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-08-09": {
+    "csvReservedUTC": "2027-01-09T06:30:00Z",
+    "board": "Small Bedroom & Closet Organization",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-08-05": {
+    "csvReservedUTC": "2027-01-09T07:30:00Z",
+    "board": "Resin Art & DIY Crafts",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-08-10": {
+    "csvReservedUTC": "2027-01-09T09:30:00Z",
+    "board": "Resin Art & DIY Crafts",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
+  },
+  "2027-01-08-06": {
+    "csvReservedUTC": "2027-01-09T11:30:00Z",
+    "board": "Cricut & Vinyl Projects",
+    "kind": "guide",
+    "nativeStatus": "CSV_PREPARED_B",
+    "priorMakeFailure": false,
+    "failed": false
   }
 }
